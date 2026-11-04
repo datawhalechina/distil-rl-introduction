@@ -65,6 +65,10 @@
 
 ---
 
+## 中文版翻译贡献者
+- [motewei](https://github.com/motewei)
+- [Qc-TX](https://github.com/Qc-TX)
+
 ## 📜 许可证
 
 本项目采用MIT许可证。详情请参阅[LICENSE](LICENSE)文件。
